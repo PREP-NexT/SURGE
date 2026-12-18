@@ -47,7 +47,8 @@ This repository accompanies the manuscript:
 
 > Zhanwei Liu, Jiangchao Qiu, Peter Burek, Ming Pan, Kei Yoshimura, Hyungjun Kim
 > and Xiaogang He.
-> **SURGE: GPU-parallel river routing with the implicit kinematic wave** (submitted).
+> **SURGE: GPU-parallel river routing with the implicit kinematic wave**.
+> arXiv preprint [arXiv:2612.27261](https://arxiv.org/abs/2612.27261), 2026.
 
 ---
 

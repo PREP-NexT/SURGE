@@ -39,4 +39,6 @@ preferred-citation:
     - family-names: He
       given-names: Xiaogang
   year: 2026
-  notes: "In preparation"
+  journal: "arXiv preprint"
+  url: "https://arxiv.org/abs/2612.27261"
+  notes: "arXiv:2612.27261"
